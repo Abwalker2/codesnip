@@ -14,12 +14,6 @@ How to Use
 
 The program runs as a persistent interactive session.
 
-Clone the repository:
-
-git clone <your_repo_url>
-cd <your_repo_folder>
-
-
 Install dependencies:
 This project requires one external library, pyperclip, for clipboard integration.
 
